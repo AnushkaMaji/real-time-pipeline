@@ -10,6 +10,11 @@ A production-style real-time data pipeline that streams fake bank transactions t
 - **Grafana** — live monitoring dashboard
 - **Docker** — fully containerized setup
 
+## Dashboard Screenshots
+
+![Dashboard Overview](screenshots/Screenshot 2026-05-18 101131.png)
+![Dashboard Panels](screenshots/Screenshot 2026-05-18 101200.png)
+
 ## Architecture
 Producer → Kafka Topic → Consumer → Prometheus → Grafana
 
