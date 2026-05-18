@@ -12,8 +12,8 @@ A production-style real-time data pipeline that streams fake bank transactions t
 
 ## Dashboard Screenshots
 
-![Dashboard Overview](screenshots/Screenshot 2026-05-18 101131.png)
-![Dashboard Panels](screenshots/Screenshot 2026-05-18 101200.png)
+![Dashboard Overview](screenshots/dashboard-overview.png)
+![Dashboard Panels](screenshots/dashboard-panels.png)
 
 ## Architecture
 Producer → Kafka Topic → Consumer → Prometheus → Grafana
